@@ -1,1 +1,1 @@
-Welcome to the D_2002 wiki!
+# [Member](https://github.com/jphacks/D_2002/wiki/Member)
