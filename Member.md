@@ -1,9 +1,3 @@
-# Our Affiliation
-## Graduate School
-- Nara Institute of Science and Technology
-### Laboratory
-- Large-Scale Systems Management
-
 # Member
 ## Takeaki Matsunaga
 ### Role
@@ -14,3 +8,9 @@
 ## Seiya Tanaka
 ### Role 
 - Hardware Engineer
+
+# Our Affiliation
+## Graduate School
+- Nara Institute of Science and Technology
+### Laboratory
+- Large-Scale Systems Management
