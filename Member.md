@@ -8,9 +8,8 @@
 ## Seiya Tanaka
 ### Role 
 - Hardware Engineer
-
-# Our Affiliation
-## Graduate School
+## Our Affiliation
+### Graduate School
 - Nara Institute of Science and Technology
-### Laboratory
+#### Laboratory
 - Large-Scale Systems Management
