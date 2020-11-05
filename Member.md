@@ -6,4 +6,4 @@
 ## Hardware Engineer
 ### Seiya Tanaka
 ## Our Affiliation
-### Large-Scale Systems Management, Nara Institute of Science and Technology, Japan
+### Large-Scale Systems Management Lab., Nara Institute of Science and Technology, Japan
