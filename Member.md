@@ -1,15 +1,9 @@
 # Member
-## Takeaki Matsunaga
-### Role
-- Leader
-## Kentaro Fujita
-### Role
-- Software Engineer
-## Seiya Tanaka
-### Role 
-- Hardware Engineer
+## Leader
+### Takeaki Matsunaga
+## Software Engineer
+### Kentaro Fujita
+## Hardware Engineer
+### Seiya Tanaka
 ## Our Affiliation
-### Graduate School
-- Nara Institute of Science and Technology
-#### Laboratory
-- Large-Scale Systems Management
+### Large-Scale Systems Management, Nara Institute of Science and Technology, Japan
