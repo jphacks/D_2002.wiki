@@ -21,5 +21,5 @@ We did an issue driven development.
 ## November 6th
 ### [Editing a Promotion Video...Done??]()
 ## November 7th
-###
+###　End!
 
