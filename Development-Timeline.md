@@ -1,1 +1,24 @@
-# 
+# Development Timeline
+## October 31st
+### Start!
+### [Server/Web...Done!](https://github.com/jphacks/D_2002/issues/4)
+### [Server/Geth...Done!](https://github.com/jphacks/D_2002/issues/8)
+### [Server/Nginx...Done!](https://github.com/jphacks/D_2002/issues/5)
+## November 1st
+### [Controller/Geth...Done!](https://github.com/jphacks/D_2002/issues/10)
+### [Controller/Nginx...Done!](https://github.com/jphacks/D_2002/issues/11)
+### [Controller/Watcher...Done!](https://github.com/jphacks/D_2002/issues/13)
+### [Introducing a CI tool...Done!](https://github.com/jphacks/D_2002/issues/28)
+## November 2nd
+### [Smart Contract(Payment)...Done!](https://github.com/jphacks/D_2002/issues/43)
+## November 3rd
+### [Controller/Display(Software)...Done!](https://github.com/jphacks/D_2002/issues/42)
+## November 4th
+### 
+## November 5th
+### [Editing a 90 Sec Pitch Video...Done!]()
+## November 6th
+### [Editing a Promotion Video...Done??]()
+## November 7th
+###
+
