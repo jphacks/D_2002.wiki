@@ -1,4 +1,5 @@
 # Development Timeline
+We did an issue driven development.
 ## October 31st
 ### Start!
 ### [Server/Web...Done!](https://github.com/jphacks/D_2002/issues/4)
