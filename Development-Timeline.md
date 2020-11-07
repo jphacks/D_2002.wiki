@@ -17,9 +17,9 @@ We did an issue driven development.
 ## November 4th
 ### 
 ## November 5th
-### [Editing a 90 Sec Pitch Video...Done!]()
+### [Editing a 90 Sec Pitch Video...Done!](https://youtu.be/wg6M0W5arro)
 ## November 6th
-### [Editing a Promotion Video...In Progress!]()
+### [Editing a Promotion Video...Done!](https://youtu.be/oBHsUKQccIk)
 ## November 7th
 ### End!
 
