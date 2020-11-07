@@ -5,7 +5,7 @@ We did an issue driven development.
 ### [Server/Web...Done!](https://github.com/jphacks/D_2002/issues/4)
 ### [Server/Geth...Done!](https://github.com/jphacks/D_2002/issues/8)
 ### [Server/Nginx...Done!](https://github.com/jphacks/D_2002/issues/5)
-### [Hardware/Lock Module Design...Done](https://github.com/jphacks/D_2002/tree/master/hardware))
+### [Hardware/Lock Module Design...Done](https://github.com/jphacks/D_2002/tree/master/hardware)
 ## November 1st
 ### [Controller/Geth...Done!](https://github.com/jphacks/D_2002/issues/10)
 ### [Controller/Nginx...Done!](https://github.com/jphacks/D_2002/issues/11)
