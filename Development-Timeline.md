@@ -1,7 +1,7 @@
 # Development Timeline
 We did an issue driven development.
 ## October 31st
-### Start!
+### Hacking Sprint Starts!
 ### [Server/Web...Done!](https://github.com/jphacks/D_2002/issues/4)
 ### [Server/Geth...Done!](https://github.com/jphacks/D_2002/issues/8)
 ### [Server/Nginx...Done!](https://github.com/jphacks/D_2002/issues/5)
@@ -25,5 +25,5 @@ We did an issue driven development.
 ## November 6th
 ### [Editing a Promotion Video...Done!](https://youtu.be/oBHsUKQccIk)
 ## November 7th
-### End!
+### Hacking Sprint Ends!
 
