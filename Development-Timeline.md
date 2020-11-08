@@ -25,5 +25,5 @@ We did an issue driven development.
 ## November 6th
 ### [Editing a Promotion Video...Done!](https://youtu.be/oBHsUKQccIk)
 ## November 7th
-### Hacking Sprint Ended!
+### Hacking Sprint Finished!
 
