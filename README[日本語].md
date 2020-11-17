@@ -51,7 +51,7 @@ Chained Boxは下記のステップによって使用できます．
 ### 特長
 ![architecture](https://github.com/jphacks/D_2002/blob/master/docs/advantages.jpeg)
 #### 1. データ・セキュリティ
-- ブロック・チェーンは悪意をもって改ざんするのは困難です．
+- ブロック・チェーンは悪意をもって改ざんするのが困難です．
 #### 2. 電子決済
 - 暗号通貨によって支払いが可能です．
 - 銀行口座や現金が不要です．
@@ -160,7 +160,7 @@ Chained Boxは下記のステップによって使用できます．
 - Takeaki Matsunaga wrote the L10-12 of [docker-compose.yml (on the Paspberry Pi)](https://github.com/jphacks/D_2002/blob/master/controller/docker-compose.yml).
 #### ウェブ・ベースのユーザーインターフェース
 - Takeaki Matsunaga wrote [web (on the ODROID-N2)](https://github.com/jphacks/D_2002/tree/master/server/web).  
-#### Designing the Lock Mechanism
+#### ロック機構の設計
 - Seiya Tanaka wrote [README.md (hardware)](https://github.com/jphacks/D_2002/tree/master/hardware#ロック機構の開発).  
 
 ### 開発のタイムライン（履歴）
