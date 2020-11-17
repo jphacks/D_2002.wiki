@@ -164,8 +164,7 @@ Chained Boxは下記のステップによって使用できます．
 - Seiya Tanaka wrote [README.md (hardware)](https://github.com/jphacks/D_2002/tree/master/hardware#ロック機構の開発).  
 
 ### 開発のタイムライン（履歴）
-- Wikiの[the development timeline](https://github.com/jphacks/D_2002/wiki/Development-Timeline)を確認してください．
+- Wikiの[開発のタイムライン](https://github.com/jphacks/D_2002/wiki/Development-Timeline)を確認してください．
 #### 製品に取り入れた研究内容（データ・ソフトウェアなど）（※アカデミック部門の場合のみ提出必須）
-#### Applied Contents from our Research
 * ブロック・チェーン
     - リレーショナル・データベースをブロック・チェーンで代替しました．
