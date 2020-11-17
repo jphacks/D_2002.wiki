@@ -43,32 +43,28 @@ Chained Boxは下記のステップによって使用できます．
 #### 2. 代金の支払いをしてください．すると，ボックスが解錠されます．商品を受け取ってください．
 
 ### なぜブロックチェーンを使うのか
-### Why Blockchain
-#### 1. Fault Tolerance
-- Blockchains are maintained by a peer-to-peer network. The system keeps running even if one node goes down.
-#### 2. Low-Cost Electronic Payment Function
-- The electronic payment function can be implemented at low cost by the blockchain. The server/client model needs a secure central server. And the server needs high-costs.
-
+#### 1. フォールト・トレランス
+- ブロック・チェーンはP2Pで管理されます. ブロック・チェーンはひとつのノードがダウンしても稼働し続けます．
+#### 2. 低コストな電子決済機能
+- ブロック・チェーンによって電子決済機能は低コストに実現できます．サーバ／クライアント型ではセキュアな中央サーバを必要とします．そして，そのようなサーバは高コストです．
 
 ### 特長
-### Advantages
 ![architecture](https://github.com/jphacks/D_2002/blob/master/docs/advantages.jpeg)
-#### 1. Data Security
-- Blockchains are difficult to change maliciously. 
-#### 2. Electric Payment
-- You can pay with crypto-currency.
-- A bank account or cash are not needed.
-#### 3. Automation
-- Smart contracts (as known as the feature of Ethereum) execute a predefined job when a predefined event happens.
-- You can see all the past transactions, since the transactions are stored in blocks.  
+#### 1. データ・セキュリティ
+- ブロック・チェーンは悪意をもって改ざんするのは困難です．
+#### 2. 電子決済
+- 暗号通貨によって支払いが可能です．
+- 銀行口座や現金が不要です．
+#### 3. 自動化
+- Ethereumの機能として知られているスマート・コントラクトは，事前定義されたイベントが発生すると，事前定義されたジョブを実行します．
+- ブロック・チェーンが過去の全てのトランザクションを保持しており，記帳の手間を減らします．
 
 ### 注力したこと（こだわり等）
-### Focused Points
-#### 1. Make the Data Secure
-- We used Ethereum blockchain. 
-#### 2. Make it Easy to Use
-- We developed the web-based user interface. And users can see the status of the box from the equipped display. 
-#### 3. Make the System Simple and Small
+#### 1. データをセキュアに
+- ブロック・チェーンのEthereumを用いています．
+#### 2. 利用は簡単に
+- ウェブ・ベースのユーザ・インターフェースを開発しました．また，ユーザはボックスのステータスを備え付けのディスプレイから確認できます．
+#### 3. システムをシンプルで小さく
 - We used single board computers to make the system simple and small. The features gave the box portability.
 #### 4. Make the Box Beautiful
 - We gave the box cool looks. We changed its boring appearance by painting. 
