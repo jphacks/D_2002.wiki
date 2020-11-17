@@ -32,16 +32,15 @@ Chained Boxはブロック・チェーンで制御されるスマートIoTボッ
 - なぜなら...
     - 現金を受け取る複雑な機構を備える必要がありません．
     - セキュリティ・レベルの高い中央サーバを管理する必要がありません（そして，その管理コストは非常に高いのです）．
-    - 個人やスモール・ビジネスIt is designed for individuals or small business.
-#### 2. Chained Box protects the merchandises and cash from dishonest thieves.
-#### 3. Chained Box stores all the past transactions. You can check the sales history.
+    - 個人やスモール・ビジネスのために設計されています．
+#### 2. Chained Boxは不誠実な盗人から商品や現金を守ります．
+#### 3. Chained Boxは過去の全てのトランザクション（取引情報）を格納します．売上履歴を確認できます．
 
 ### 使用方法
-### How to Use
 ![how to use](https://github.com/jphacks/D_2002/blob/master/docs/how_to_use.jpeg)
-You can use Chained Box as following steps.  
-#### 1. Scan the QR code. Then access our web page. (Chrome is strongly recommended.)  
-#### 2. Pay for the merchandise. Then the box is unlocked. Get your item.
+Chained Boxは下記のステップによって使用できます．
+#### 1. QRコードを読み込んでください．その後，ウェブ・ページにアクセスしてください．（Chromeを強くおすすめします．）  
+#### 2. 代金の支払いをしてください．すると，ボックスが解錠されます．商品を受け取ってください．
 
 ### なぜブロックチェーンを使うのか
 ### Why Blockchain
