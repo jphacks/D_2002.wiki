@@ -32,7 +32,7 @@ Chained Boxはブロック・チェーンで制御されるスマートIoTボッ
 - なぜなら...
     - 現金を受け取る複雑な機構を備える必要がありません．
     - セキュリティ・レベルの高い中央サーバを管理する必要がありません（そして，その管理コストは非常に高いのです）．
-    - It is designed for individuals or small business.
+    - 個人やスモール・ビジネスIt is designed for individuals or small business.
 #### 2. Chained Box protects the merchandises and cash from dishonest thieves.
 #### 3. Chained Box stores all the past transactions. You can check the sales history.
 
