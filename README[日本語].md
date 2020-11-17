@@ -158,7 +158,7 @@ Chained Boxは下記のステップによって使用できます．
 #### Dockerコンテナの映像出力をホストマシンへフォワーディング
 - Takeaki Matsunaga wrote the L68-72, L76-80, L85-86, and L95-96 of [watch.py (on the Paspberry Pi)](https://github.com/jphacks/D_2002/blob/master/controller/watcher/src/watch.py).  
 - Takeaki Matsunaga wrote the L10-12 of [docker-compose.yml (on the Paspberry Pi)](https://github.com/jphacks/D_2002/blob/master/controller/docker-compose.yml).
-#### ウェブ・ベースのユーザーインターフェース
+#### ウェブ・ベースのユーザ・インターフェース
 - Takeaki Matsunaga wrote [web (on the ODROID-N2)](https://github.com/jphacks/D_2002/tree/master/server/web).  
 #### ロック機構の設計
 - Seiya Tanaka wrote [README.md (hardware)](https://github.com/jphacks/D_2002/tree/master/hardware#ロック機構の開発).  
