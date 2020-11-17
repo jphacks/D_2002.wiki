@@ -11,24 +11,20 @@
 <!-- [![IMAGE ALT TEXT HERE](https://jphacks.com/wp-content/uploads/2020/09/JPHACKS2020_ogp.jpg)](https://www.youtube.com/watch?v=G5rULR53uMk) -->
 
 ![eye-catching](https://github.com/jphacks/D_2002/blob/master/docs/eye-catching.jpeg)
-## 90 Sec. Pitch Video 
+## 90秒ピッチビデオ 
 [![JPHACKS 90 Sec. Pitch](http://img.youtube.com/vi/wg6M0W5arro/0.jpg)](http://www.youtube.com/watch?v=wg6M0W5arro "JPHACKS 90 Sec. Pitch")
-## Promotion Video
+## プロモーションビデオ
 [![Chained Box Promo](http://img.youtube.com/vi/oBHsUKQccIk/0.jpg)](http://www.youtube.com/watch?v=oBHsUKQccIk "Chained Box Promo")
 
 ## チーム名
-## Team Name
 ### LSM-NAIST
 ### 私たちについて
-### About Us
-- We are master's students of Large-Scale Systems Management Lab., Nara Institute Science and Technology, Japan.
+- 私たちは奈良先端科学技術大学院大学の大規模システム管理研究室に所属する修士課程の学生です．
 ## 製品概要
-## Product Outline
 ![product](https://github.com/jphacks/D_2002/blob/master/docs/product.jpeg)
 ### 背景(製品開発のきっかけ、課題等） 
-### Background
 ![architecture](https://github.com/jphacks/D_2002/blob/master/docs/honesty_stand.jpeg)
-Honesty stands are unmanned stores. As you can guess form the word “honesty”, the buyers are expected to be “honest”. But sometimes, the merchandises or the cash from the sales are stolen by dishonest thieves. The result shouldn't be a surprise to anyone. Billy Joel sings "Honesty is a such lonely word. Everyone is so untrue". ***Protecting the merchandises and the cash with existing vending machines is one solution, but the price of them is high. Therefore, buying an existing vending machine doesn't pay off in the end. Then, we propose a simple and low-cost smart IoT box named “Chained Box” for small business.***
+無人販売所は英語で「Honesty Stand(誠実販売所)」といいます．「誠実」という言葉から想像できるように，買い手は「誠実」であることを期待されています．しかし，ときに商品や売上の現金が不誠実な盗人にとられてしまうことがあります．しかし，驚くことではないかもしれません．ビリー・ジョエルだって「誠実さとはなんて寂しい言葉なのだろう．みんな不実なのに．」と歌っています．***既存の自販機を使うことで商品や現金を守ることは，ひとつの解決策なのかもしれません．しかし，自販機は高価です．したがって，既存の自販機を購入しても，売上に見合わないかもしれません．そこで，私たちはシンプルで低コストなスマートIoTボックスである「Chained Box」を提案します．***
 ### 製品説明（具体的な製品の説明）
 ### Product Description
 Chained Box is a smart IoT box controlled by a blockchain. It enables to protect the merchandises and the sales.
