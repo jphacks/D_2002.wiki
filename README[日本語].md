@@ -28,7 +28,7 @@
 ### 製品説明（具体的な製品の説明）
 Chained Boxはブロック・チェーンで制御されるスマートIoTボックスです．商品や売上を守ります．買い手は電子決済（暗号通貨）によって支払いが可能です．売りは支払いを安全に受け取ることできます．そして，売上履歴はブロック・チェーンに格納されるので，売り手は記帳から開放されます．その結果，より本業に集中することが可能です．
 ### 解決出来ること
-#### 1. Chawed Boxはシンプルで安価
+#### 1. Chained Boxはシンプルで安価
 - なぜなら...
     - 現金を受け取る複雑な機構を備える必要がありません．
     - セキュリティ・レベルの高い中央サーバを管理する必要がありません（そして，その管理コストは非常に高いのです）．
@@ -65,52 +65,44 @@ Chained Boxは下記のステップによって使用できます．
 #### 2. 利用は簡単に
 - ウェブ・ベースのユーザ・インターフェースを開発しました．また，ユーザはボックスのステータスを備え付けのディスプレイから確認できます．
 #### 3. システムをシンプルで小さく
-- We used single board computers to make the system simple and small. The features gave the box portability.
-#### 4. Make the Box Beautiful
-- We gave the box cool looks. We changed its boring appearance by painting. 
-#### 5. Make it Practical
-- The lock mechanism has practical durability, adopting hard materials (metal and plastic). Plus, the mechanism is small to maximize the capacity of the box.
-#### 6. Make our Perspective Global
-- We made this README.md and the 90 sec pitch video in English to let the world know our product.
+- シングルボード・コンピュータを用いて，システムをシンプルで小さくしました．それによって，携帯性を実現しました．
+#### 4. ボックスを美しく
+- クールな外観を与えました．つまらない見た目を塗装で変えました．
+#### 5. 実用的に
+- 硬い素材（金属・プラスチック）を採用したため，ロック機構は実用的な耐久性をもちます．さらに，ロック機構は小さく，ボックスの容量を最大化します．
+#### 6. 視座をグローバルに
+- README.mdや90秒ピッチビデオでは英語を用い，プロダクトを世界に向けて発信しました．
 
 ### 今後の展望
-### Future Work
-- Browsing the sales history
-- Notification of out of stock to sellers/customers
-- Promoting new arrivals to customers via push notification
-- Monitoring open/close of the lid, automatically locking
+- 売上履歴の検索機能
+- 買い手／売り手双方への在庫通知
+- 買い手への新着商品の通知
+- 扉の開閉検知と自動施錠
 
 
 ### その他のユースケース
-### Other Use Cases
 ![architecture](https://github.com/jphacks/D_2002/blob/master/docs/use_cases.jpeg)
-#### 1. Delivery
-#### 2. Sharing
-#### 3. Traceability
+#### 1. 配達
+#### 2. シェアリング
+#### 3. トレーサビリティ
 
 
 ## 開発
-## Development
 ### システムの構成
-### System Architecture
 ![architecture](https://github.com/jphacks/D_2002/blob/master/docs/system_architecture.jpeg)
 ### 物理構成
-### Physical Architecture
 ![architecture](https://github.com/jphacks/D_2002/blob/master/docs/physical_architecture.jpeg)
 ### ボックスの構成
-### Box Component
 ![box component](https://github.com/jphacks/D_2002/blob/master/docs/box_component.jpeg)
 
 ### 活用した技術
-### Technologies We Used
-- Blockchain
-- IoT with Single Board Computers
-- Web Framework
-- Virtualization with Containers
-- Continuos Integration Tool
+- ブロック・チェーン
+- シングルボード・コンピュータを伴ったIoT
+- ウェブ・フレームワーク
+- コンテナ仮想化
+- CIツール
 
 #### フレームワーク・ライブラリ・モジュール
-#### Frameworks, Libraries, Modules
 * Software
     - Web Server (WS)
         - Nginx: Web server and reverse proxy
@@ -128,7 +120,6 @@ Chained Boxは下記のステップによって使用できます．
         - Docker-compose: Orchestration tool for Docker
 
 #### デバイス
-#### Devices
 * Hardware
     - Chained Box
         - Controller (LC/BC)
@@ -148,37 +139,33 @@ Chained Boxは下記のステップによって使用できます．
         - DOCOMO Hikari Router: Wi-Fi Router
 
 ### 独自技術 
-### Our Own Technologies
-#### Smart Contract
-- We automate payment with smart contracts (Solidity).
-#### Virtualization
-- We used virtualization technologies (especially docker) in all the processes. 
-#### Painting
-- Product-level paint with strong base painting and finish coating
-#### Processing Parts of Mechanisms 
-- We processed small plastic parts precisely and accurately.
+#### スマート・コントラクト
+- スマート・コントラクト（Solidity）によって決済を自動化しました．
+#### 仮想化
+- 全てのプロセスで仮想化技術（特にDocker）を用いました．
+#### 塗装
+- 製品レベルの強力な下地塗装や仕上塗装を施しました．
+#### 機構の部品加工
+- 精密かつ丁寧にプラスチックの部品を加工しました．
 
 
 ### ハッカソンで開発した独自機能・技術
-### Our Own Features Made in this Hackathon
-#### Payment Contract
+#### スマート・コントラクト
 - Kentaro Fujita wrote [lock.sol (on the Blockchain)](https://github.com/jphacks/D_2002/blob/master/server/web/src/static/contracts/lock.sol).    
-#### Implementation of Blockchain in Multiple Single Board Computers
+#### 複数のシングルボード・コンピュータ上でのブロック・チェーンの実装
 - Kentaro Fujita wrote [geth (on the Raspberry Pi)](https://github.com/jphacks/D_2002/tree/master/controller/geth).  
 - Kentaro Fujita wrote [geth (on the ODROID-N2)](https://github.com/jphacks/D_2002/tree/master/server/geth).  
-#### Forwarding the Video Output from a Docker Container to the Host Machine
+#### Dockerコンテナの映像出力をホストマシンへフォワーディング
 - Takeaki Matsunaga wrote the L68-72, L76-80, L85-86, and L95-96 of [watch.py (on the Paspberry Pi)](https://github.com/jphacks/D_2002/blob/master/controller/watcher/src/watch.py).  
 - Takeaki Matsunaga wrote the L10-12 of [docker-compose.yml (on the Paspberry Pi)](https://github.com/jphacks/D_2002/blob/master/controller/docker-compose.yml).
-#### Web-based User Interface
+#### ウェブ・ベースのユーザーインターフェース
 - Takeaki Matsunaga wrote [web (on the ODROID-N2)](https://github.com/jphacks/D_2002/tree/master/server/web).  
 #### Designing the Lock Mechanism
 - Seiya Tanaka wrote [README.md (hardware)](https://github.com/jphacks/D_2002/tree/master/hardware#ロック機構の開発).  
 
 ### 開発のタイムライン（履歴）
-### Development Timeline (History)
-- Please check [the development timeline](https://github.com/jphacks/D_2002/wiki/Development-Timeline) on the wiki.
-
+- Wikiの[the development timeline](https://github.com/jphacks/D_2002/wiki/Development-Timeline)を確認してください．
 #### 製品に取り入れた研究内容（データ・ソフトウェアなど）（※アカデミック部門の場合のみ提出必須）
 #### Applied Contents from our Research
-* Blockchain
-    - Substitute  a blockchain for a relational database
+* ブロック・チェーン
+    - リレーショナル・データベースをブロック・チェーンで代替しました．
