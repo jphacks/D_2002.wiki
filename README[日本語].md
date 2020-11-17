@@ -1,5 +1,5 @@
 # CHAINED BOX
-### 昨年の組織委員長の「グローバルに戦えるところを次の目標にしてほしい」というコメントを受けて，英語で記載します．
+### 日本語のREADMEです．英語版は[こちら](https://github.com/jphacks/D_2002/).
 - Wiki (Github)  
     - [![wiki](https://img.shields.io/badge/wiki-written-green)](https://github.com/jphacks/D_2002/wiki)
 - CI (Travis)
