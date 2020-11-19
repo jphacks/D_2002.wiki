@@ -1,5 +1,5 @@
 # CHAINED BOX
-### 日本語のREADMEです．英語版は[こちら](https://github.com/jphacks/D_2002/).
+### 日本語のREADMEです．English page is [here](https://github.com/jphacks/D_2002/).
 - Wiki (Github)  
     - [![wiki](https://img.shields.io/badge/wiki-written-green)](https://github.com/jphacks/D_2002/wiki)
 - CI (Travis)
