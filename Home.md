@@ -1,3 +1,4 @@
+# [README[日本語]](https://github.com/jphacks/D_2002/wiki/README%5B%E6%97%A5%E6%9C%AC%E8%AA%9E%5D)
 # [Member](https://github.com/jphacks/D_2002/wiki/Member)
 # [Development Timeline](https://github.com/jphacks/D_2002/wiki/Development-Timeline)
 # [Award](https://github.com/jphacks/D_2002/wiki/Award)
